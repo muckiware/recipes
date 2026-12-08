@@ -13,7 +13,8 @@ Shopware Checkout bundle and the Shopware installer kernel.
 | Package | Recipe version | Applies to | Purpose |
 |---|---|---|---|
 | `muckiware/core` | `0.0` | `0.0.x` | Bundles, project skeleton, front controller using `Muckiware\Core\Installer\InstallerKernel` |
-| `muckiware/core` | `0.1` | `>= 0.1` | Same skeleton, front controller delegates to `Muckiware\Core\Framework\Adapter\Kernel\KernelBootstrap` |
+| `muckiware/core` | `0.1` | `0.1.x` | Same skeleton, front controller delegates to `Muckiware\Core\Framework\Adapter\Kernel\KernelBootstrap` |
+| `muckiware/core` | `0.2` | `>= 0.2` | Same as `0.1` |
 | `muckiware/master` | `0.0` | `>= 0.0` | Registers `Muckiware\Master\Administration`, adds the administration build scripts to `bin/` |
 | `shopware/core` | `6.7` | `>= 6.7` | **Override**: no bundles and no files, suppresses the official `shopware/core` recipe |
 | `symfony/mcp-bundle` | `0.1` | `>= 0.1` | Registers `Symfony\AI\McpBundle\McpBundle` only (no config or route files) |
@@ -69,7 +70,8 @@ The recipe version is a `<major>.<minor>` directory. Flex reduces the installed 
 `major.minor` (`0.0.3.0` -> `0.0`, `6.7.15.0` -> `6.7`) and picks the **highest recipe version that
 is lower than or equal to it**. Examples:
 
-- `muckiware/core` `0.0.3.0` -> recipe `0.0`; `0.1.0.0` or `0.4.2.0` -> recipe `0.1`
+- `muckiware/core` `0.0.3.0` -> recipe `0.0`; `0.1.0.0` -> recipe `0.1`; `0.2.0.0` or `0.4.2.0` -> recipe `0.2`
+- `muckiware/master` `0.0.2.0` -> recipe `0.0`
 - `symfony/mcp-bundle` `0.9.0`, `0.11.0`, `0.13.0` -> recipe `0.1`
 
 ## Adding or changing a recipe
