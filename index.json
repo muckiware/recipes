@@ -6,7 +6,8 @@
     "recipes": {
         "muckiware/core": [
             "0.0",
-            "0.1"
+            "0.1",
+            "0.2"
         ],
         "muckiware/master": [
             "0.0"
